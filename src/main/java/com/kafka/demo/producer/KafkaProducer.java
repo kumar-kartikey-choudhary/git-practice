@@ -16,10 +16,7 @@ public class KafkaProducer {
         this.kafkaTemplate = kafkaTemplate;
     }
 
-    public void sendMessage(String message)
-    {
-        kafkaTemplate.send("kafka-topic", message);
-    }
+
 
 }
 
